@@ -47,7 +47,7 @@ services:
   # --------------------------------------
   hhc-db:
     platform: linux/amd64
-    image: postgis/postgis:latest
+    image: postgis/postgis:17-3.6
     container_name: hhc-db
     networks:
       - hhc-network
