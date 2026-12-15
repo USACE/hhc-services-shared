@@ -50,7 +50,7 @@ jobs:
         with:
           aws-region: ${{ env.AWS_REGION }}
           role-to-assume: ${{ env.ROLE_TO_ASSUME }}
-          role-session-name: gha-ldm-migration-${{ github.run_id }}
+          role-session-name: hhc-shared-migration-${{ github.run_id }}
 
       - name: Verify identity
         run: aws sts get-caller-identity
